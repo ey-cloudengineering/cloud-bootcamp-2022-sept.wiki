@@ -22,7 +22,7 @@ Connect to your Azure Dev Test Labs Bastion VM from [[Creating Lab Environment]]
 
 ## Git Clone
 
-1. Open a CLI (Command Line Interface) on your local computer (not on the virtual machine from the previous lab). For Windows this is a PowerShell terminal. For Mac this is Terminal.
+1. Open a CLI (Command Line Interface) on the bastion Dev Test Labs VM (not on the virtual machine from the previous lab). For Windows this is a PowerShell terminal. For Mac this is Terminal.
 
 Windows - Right Click Window Start Menu icon and select *Windows Powershell*
 
