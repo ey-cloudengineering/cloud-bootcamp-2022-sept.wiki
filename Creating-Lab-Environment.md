@@ -46,12 +46,17 @@ The password must contain at least 3 of the following character classes:
 The lab VM has been created in a secure network and are not visible to the public internet. To connect to your newly created VM, we will be using Azure Bastion. 
 
 1. Search for your own personal VM by its name (as specified in the above steps) using the quick search text box, and select the *Virtual Machine* result.
-2. On the Virtual Machine blade, select *Connect --> Bastion*
+
+2. Make sure the status is Running. If not, click Start and wait for the virtual machine to start.
+![image](https://user-images.githubusercontent.com/68767923/192943023-811741bc-b74a-4a4c-8483-57b970327b5d.png)
+
+
+3. On the Virtual Machine blade, select *Connect --> Bastion*
 
 ![image](https://user-images.githubusercontent.com/68767923/190286652-316251d5-e300-4309-a135-64a7d03fd15e.png)
 
-3. Enter the Username and Password set in the previous section to connect to the VM
+4. Enter the Username and Password set in the previous section to connect to the VM
 
 ![image](https://user-images.githubusercontent.com/68767923/190286713-8b19245f-2c08-4448-8fb4-4a86da2993e6.png)
 
-4. This will open a new tab in your browser which contain a secure Remote Desktop session to your Lab VM
+5. This will open a new tab in your browser which contain a secure Remote Desktop session to your Lab VM
