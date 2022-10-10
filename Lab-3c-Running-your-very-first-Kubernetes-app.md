@@ -54,11 +54,10 @@ Using the Kubernetes Cluster from Lab 3b. If you don't have the credentials use 
 ![image](https://user-images.githubusercontent.com/29214831/194740526-1a9e3b2d-1ffa-4ba3-9316-35256880f6b3.png)
 
 3. Get the connection details by click 'Connect' in the top ribbon of the cluster
-[[/.attachments/image-1c36c4cd-f14b-4c54-9b84-c218dd627c72.png]]
-
+![image](https://user-images.githubusercontent.com/29214831/194841698-0c55580d-21d7-4bc8-84e7-4250cc5bf8cc.png)
 5. Copy and paste the commands shown in the pop out into your Command Line Interface (CLI) using Powershell or Terminal
-[[/.attachments/image-a4565036-a571-44d9-9f35-c4da4cf5f200.png]]
-[[/.attachments/image-22f90944-61fc-45ff-bd70-4b1cdeee7c21.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841737-335fbc8b-7d8f-4f82-a783-d2722c87ee1a.png)
+![image](https://user-images.githubusercontent.com/29214831/194841759-1044296b-866c-418c-8ff3-bf2dc4304f99.png)
 ## Create a Namespace
 
 Namespaces are a grouping construct. All objects are either Cluster or Namespace scoped.
@@ -68,7 +67,7 @@ Namespaces are a grouping construct. All objects are either Cluster or Namespace
 ```
 kubectl create namespace lab3-<initials##>-01
 ```
-[[/.attachments/image-14d9ae18-0dff-4daa-9a3a-9dc7c2e73741.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841778-b89c13c3-faf8-415a-8cb5-486565be6a6f.png)
 
 > **Did you know?** Most Kubernetes objects have a short form name. You can you `ns` instead of `namespace` in the above command
 
@@ -77,7 +76,7 @@ kubectl create namespace lab3-<initials##>-01
 ```sh
 kubectl config set-context --current --namespace=lab3-<initials>-01
 ```
-[[/.attachments/image-31bf6aa2-467a-434c-9c42-426068e8170f.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841816-a40c1d6c-a1b5-4a48-8c3e-e83277d8bc36.png)
 
 > **Tip:** If you don't switch the context, you will have to enter the namespace in every subsequent command
 
@@ -86,7 +85,7 @@ kubectl config set-context --current --namespace=lab3-<initials>-01
 ```sh
 kubectl config get-contexts
 ```
-[[/.attachments/image-0525ade9-4a00-4d9c-b3f2-b52ffe45bf63.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841839-8fad3486-71bf-4c3f-b1c8-49619f708142.png)
 
 ## Deploy the application and configure networks
 
@@ -103,7 +102,7 @@ We need to describe the object that we want created, in this case its a Deployme
 ```sh
 kubectl apply -f deployment.yaml
 ```
-[[/.attachments/image-af232530-add6-4db8-b8d5-a3406ca1cb4f.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841866-6a0acbf3-93df-4184-b055-a3e9208a1db4.png)
 
 > **Tip:** learn more about default labels [here](https://kubernetes.io/docs/concepts/overview/working-with-objects/common-labels/)
 
@@ -112,7 +111,7 @@ kubectl apply -f deployment.yaml
 ```sh
 kubectl get pods -w
 ```
-[[/.attachments/image-e0becbdc-1413-4ac1-ba06-7077d3b09160.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841891-00846e29-e6ed-4b94-ac1e-9cb866b01f24.png)
 
 5. Make sure there are 1/1 pods ready and in 'Running' state.  
 
@@ -146,13 +145,13 @@ Similar to how networking exists inside a Cloud and between Virtual Machines, Ku
 ```sh
 kubectl apply -f service.yaml
 ```
-[[/.attachments/image-1e419c45-8ba2-4f34-8c90-2acb35f8fa70.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841911-d157fb9f-020e-41bb-b113-5e21a544af63.png)
 
 2. Confirm the service exists
 ```sh
 kubectl get svc -l 'app.kubernetes.io/name=mario'
 ```
-[[/.attachments/image-5ba5bc17-e363-4039-8d35-0da2d51156b8.png]]
+![image](https://user-images.githubusercontent.com/29214831/194841933-fd014aa0-0089-4892-941d-ddfbd7e1fe98.png)
 > **Hint:** if a Cluster-IP is declared the registration worked.
 
 3. Attempt to port-forward to the service.
@@ -198,14 +197,14 @@ helm install ingress-nginx ingress-nginx/ingress-nginx --create-namespace --name
 ```
 
 > **Did you know?** We could have achieved a similar objective by enabling the AKS Application Gateway Ingress Controller add-on. Most Kubernetes-as-a-Service cloud offerings will offer some form of this.
-[[/.attachments/image-4a2b6ecc-f463-4aa0-959b-f7664cfc379c.png]]
+![image](https://user-images.githubusercontent.com/29214831/194842015-05c03021-c4e5-4fb8-b4a2-9a317cb05b21.png)
 
 2. Confirm the objects have been created. It may take some for the ExternalIP to appear. Keep checking until you see one for the LoadBalancer.
 
 ```sh
 kubectl get service -n nginx
 ```
-[[/.attachments/image-539e12d6-7a17-4719-8bee-2015b78e7223.png]]
+![image](https://user-images.githubusercontent.com/29214831/194842044-4763a659-54ac-43ed-9d84-b1d3f58f5ecb.png)
 
 
 ### Verify Access
@@ -216,7 +215,7 @@ kubectl get service -n nginx
 kubectl get ingress -l 'app.kubernetes.io/name=mario'
 ```
 
-[[/.attachments/image-36088f7a-09eb-48cd-bb2f-2975baba7a87.png]]
+![image](https://user-images.githubusercontent.com/29214831/194842067-f2abe60d-fea2-4645-8a8b-2fd06b933111.png)
 
 2. Take the ExternalIP and put into a browser. 
 
