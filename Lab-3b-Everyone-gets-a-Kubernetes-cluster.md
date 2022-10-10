@@ -54,11 +54,7 @@ This lab will be completed using the Azure Portal GUI.  Please make sure you can
 
 9.  Review details of the Kubernetes cluster and if all okay click on **Create**
 
-[[/.attachments/image-ddd47410-2052-4baf-88a9-1a406cb12ffc.png]]
-
 10.  Wait as all the dependent components and the kubernetes cluster is created.  Make sure there are no errors creating any of the objects and matches the list below.
-
-[[/.attachments/image-b66898e7-ed61-4d0a-b731-ecb453f71284.png]]
 
 ***Lab3b Completed!***  You will be using the Kubernetes Cluster for practical reasons in the next lab.
 
