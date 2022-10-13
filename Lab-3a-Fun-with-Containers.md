@@ -91,7 +91,7 @@ docker run -d -p 8800:80 <your name>_web
 ```
 _Translation for the command: docker run -d (detached) -p (expose port 80 from the container to port 80 on my network) image name_
 
-![image](https://user-images.githubusercontent.com/29214831/194840759-b708adc2-95de-4f9e-b401-4b87d9e09962.png)
+![image](https://user-images.githubusercontent.com/68767923/195486077-21f12747-4eb5-4fb3-977e-7e8cea0ee7a7.png)
 
 
 
