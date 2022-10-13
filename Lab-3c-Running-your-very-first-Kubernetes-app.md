@@ -5,7 +5,7 @@
 - Understanding of Kubernetes networking and architecture
 
 # Required before getting started
-- [ ] Access the Azure Portal https://portal.azure.com/e12afd70-6ec4-47df-8300-a42b0a0870e8
+- [ ] Access the Azure Portal <handout>
 - [ ] Lab Environment VM. The environment was created as part of day 1 Lab. https://github.com/ey-cloudengineering/cloud-bootcamp-2022-sept/wiki/Creating-Lab-Environment
 - [ ] Kubernetes cluster created from Lab 3b
 
@@ -20,7 +20,7 @@ First we need to setup your workstation for the lab environment. This will requi
 1. Open a PowerShell terminal (Terminal on Mac)
 2. Navigate to where you pulled down the terraform files from the previous exercise
 ```
-cd ~\Documents\source\ey_cloud_fundamentals
+cd ~\Documents\source\cloud-bootcamp-2022-sept
 ```
 
 3. Update the repository by issuing a git pull to download the latest code
@@ -29,7 +29,7 @@ git pull
 ```
 4.  and open the lab_3c folder.
 ```
-cd ~\Documents\source\ey_cloud_fundamentals\lab_3\lab_3c\
+cd ~\Documents\source\cloud-bootcamp-2022-sept\lab_3\lab_3c\
 ```
 
 
@@ -37,7 +37,7 @@ cd ~\Documents\source\ey_cloud_fundamentals\lab_3\lab_3c\
 ## Login to Azure via the CLI
 
 ```
-az login -t e12afd70-6ec4-47df-8300-a42b0a0870e8
+az login -t <tenant_id>
 ```
 
 # Lab instructions
@@ -54,10 +54,10 @@ Using the Kubernetes Cluster from Lab 3b. If you don't have the credentials use 
 ![image](https://user-images.githubusercontent.com/29214831/194740526-1a9e3b2d-1ffa-4ba3-9316-35256880f6b3.png)
 
 3. Get the connection details by click 'Connect' in the top ribbon of the cluster
-![image](https://user-images.githubusercontent.com/29214831/194841698-0c55580d-21d7-4bc8-84e7-4250cc5bf8cc.png)
+![image](https://user-images.githubusercontent.com/68767923/195486445-f8638579-c9e8-4c13-9336-146e02abb24d.png)
 5. Copy and paste the commands shown in the pop out into your Command Line Interface (CLI) using Powershell or Terminal
-![image](https://user-images.githubusercontent.com/29214831/194841737-335fbc8b-7d8f-4f82-a783-d2722c87ee1a.png)
-![image](https://user-images.githubusercontent.com/29214831/194841759-1044296b-866c-418c-8ff3-bf2dc4304f99.png)
+![image](https://user-images.githubusercontent.com/68767923/195486543-e08f7d22-86da-44a3-9d99-f2c6db7013d8.png)
+![image](https://user-images.githubusercontent.com/68767923/195486684-335de1bc-1731-49cd-985c-a554d3c848b5.png)
 ## Create a Namespace
 
 Namespaces are a grouping construct. All objects are either Cluster or Namespace scoped.
@@ -67,7 +67,7 @@ Namespaces are a grouping construct. All objects are either Cluster or Namespace
 ```
 kubectl create namespace lab3-<initials##>-01
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841778-b89c13c3-faf8-415a-8cb5-486565be6a6f.png)
+![image](https://user-images.githubusercontent.com/68767923/195486746-13769013-b74d-43da-86f2-27fa89b09c4c.png)
 
 > **Did you know?** Most Kubernetes objects have a short form name. You can you `ns` instead of `namespace` in the above command
 
@@ -76,7 +76,8 @@ kubectl create namespace lab3-<initials##>-01
 ```sh
 kubectl config set-context --current --namespace=lab3-<initials>-01
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841816-a40c1d6c-a1b5-4a48-8c3e-e83277d8bc36.png)
+![image](https://user-images.githubusercontent.com/68767923/195486977-6d0bd97f-f6f4-407d-a40c-437a4329be90.png)
+
 
 > **Tip:** If you don't switch the context, you will have to enter the namespace in every subsequent command
 
@@ -85,7 +86,7 @@ kubectl config set-context --current --namespace=lab3-<initials>-01
 ```sh
 kubectl config get-contexts
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841839-8fad3486-71bf-4c3f-b1c8-49619f708142.png)
+![image](https://user-images.githubusercontent.com/68767923/195487047-5f35f508-b5f3-4e3d-b474-705d7073ffae.png)
 
 ## Deploy the application and configure networks
 
@@ -102,7 +103,7 @@ We need to describe the object that we want created, in this case its a Deployme
 ```sh
 kubectl apply -f deployment.yaml
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841866-6a0acbf3-93df-4184-b055-a3e9208a1db4.png)
+![image](https://user-images.githubusercontent.com/68767923/195487128-6024296e-3c20-4747-9b5f-419d87de12bf.png)
 
 > **Tip:** learn more about default labels [here](https://kubernetes.io/docs/concepts/overview/working-with-objects/common-labels/)
 
@@ -111,7 +112,7 @@ kubectl apply -f deployment.yaml
 ```sh
 kubectl get pods -w
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841891-00846e29-e6ed-4b94-ac1e-9cb866b01f24.png)
+![image](https://user-images.githubusercontent.com/68767923/195487216-a0e554c6-a96f-4884-90b0-b142f19bd2b8.png)
 
 5. Make sure there are 1/1 pods ready and in 'Running' state.  
 
@@ -145,13 +146,13 @@ Similar to how networking exists inside a Cloud and between Virtual Machines, Ku
 ```sh
 kubectl apply -f service.yaml
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841911-d157fb9f-020e-41bb-b113-5e21a544af63.png)
+![image](https://user-images.githubusercontent.com/68767923/195487325-caa67783-0167-4087-94f9-03e3303ce463.png)
 
 2. Confirm the service exists
 ```sh
 kubectl get svc -l 'app.kubernetes.io/name=mario'
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841933-fd014aa0-0089-4892-941d-ddfbd7e1fe98.png)
+![image](https://user-images.githubusercontent.com/68767923/195487391-ae5e9e44-14ff-4f4e-adc9-33b949ff68f1.png)
 > **Hint:** if a Cluster-IP is declared the registration worked.
 
 3. Attempt to port-forward to the service.
@@ -204,7 +205,7 @@ helm install ingress-nginx ingress-nginx/ingress-nginx --create-namespace --name
 ```sh
 kubectl get service -n nginx
 ```
-![image](https://user-images.githubusercontent.com/29214831/194842044-4763a659-54ac-43ed-9d84-b1d3f58f5ecb.png)
+![image](https://user-images.githubusercontent.com/68767923/195487528-935913de-267c-4742-a520-6905eafd0098.png)
 
 
 ### Verify Access
@@ -215,7 +216,7 @@ kubectl get service -n nginx
 kubectl get ingress -l 'app.kubernetes.io/name=mario'
 ```
 
-![image](https://user-images.githubusercontent.com/29214831/194842067-f2abe60d-fea2-4645-8a8b-2fd06b933111.png)
+![image](https://user-images.githubusercontent.com/68767923/195487599-c0dad08b-09c6-44ef-8e34-218e1f82b39d.png)
 
 2. Take the ExternalIP and put into a browser. 
 
