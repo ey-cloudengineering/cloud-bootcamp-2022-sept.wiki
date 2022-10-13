@@ -22,6 +22,35 @@ This lab will be completed using the Azure Portal GUI.  Please make sure you can
 
 # Lab instructions
 
+## Create Resource Group
+1. Click "**Resource Group**"
+
+![image](https://user-images.githubusercontent.com/68767923/190288095-a3865d6a-28e4-484e-89a0-dce5ed139f19.png)
+
+2. Click "**+ Create**"
+
+![image](https://user-images.githubusercontent.com/68767923/190287380-825207f7-c243-48a8-a000-70a2bb08f25e.png)
+
+3. For Resource Group enter rg-c101-lab01-[region]-[2 letter initials][2 digits], e.g., rg-c101-lab01-mel-tt01.
+[[Resource Naming Convention]]
+
+4. For Region select your **assigned region from the lab handout**. (Asia Pacific) Australia Southeast or (Asia Pacific) Australia East
+
+5. Click **Review + create** at the bottom of the screen.
+
+![image](https://user-images.githubusercontent.com/68767923/190287330-bbccd094-ef0d-43b9-8d2e-35624f386133.png)
+
+
+6. On the next screen you should see a Validation passed message.  If so click on **Create** at the bottom of the screen.
+
+![image](https://user-images.githubusercontent.com/68767923/190287436-f86dcc19-9e34-4d36-99e5-dff5738fd4dd.png)
+
+7. You should see your new Resource Group in the list of Resource Groups.  Congratulations you've created your first Azure object.
+
+![image](https://user-images.githubusercontent.com/68767923/190287593-12b84a9e-dba3-4781-8833-34a43f29f737.png)
+
+## Create an Azure Kubernetes Cluster
+
 1. Click on **Create a resource** in the Azure Portal Home page
 
 [[/.attachments/image-93e2de3d-2dbd-436c-9ec4-b18fbc608cff.png]]
