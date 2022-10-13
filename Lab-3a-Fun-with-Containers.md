@@ -177,12 +177,13 @@ Let's try running one of your mates containers
 ```
 docker run -d -p 80:80 acrcloud101lab03.azurecr.io/<image name>
 ```
-![image](https://user-images.githubusercontent.com/29214831/194841027-0f568af1-2dc8-4b97-83cc-b98fe4edeb3a.png)
+![image](https://user-images.githubusercontent.com/68767923/195485361-d9f5cddf-7092-4f88-acc7-45dfa17c3f07.png)
 
 Open a web browser and type in the address http://localhost
 
 and you should see your mates container!
 
-![image](https://user-images.githubusercontent.com/68767923/195485361-d9f5cddf-7092-4f88-acc7-45dfa17c3f07.png)
+![image](https://user-images.githubusercontent.com/29214831/194841055-389cdb0c-0a30-439e-9224-e33896f4772f.png)
+
 
 ***Lab3a Completed!*** 
