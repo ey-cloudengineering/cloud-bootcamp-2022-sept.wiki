@@ -25,8 +25,9 @@ Follow these steps to install Docker Desktop on your Lab Environment
 
 1. Open a PowerShell terminal as Administrator
 2. Install WSL: `wsl --install -d Ubuntu`
-3. Install Docker `choco install docker-desktop`
-4. Restart the Lab Environment. Docker Desktop should start upon login, otherwise it can be started manually.
+3. If asked, reboot the VM by clicking "Restart" in the Azure Portal VM page
+4. Install Docker `choco install docker-desktop`
+5. Restart the Lab Environment. Docker Desktop should start upon login, otherwise it can be started manually.
 
 # Lab Setup
 
