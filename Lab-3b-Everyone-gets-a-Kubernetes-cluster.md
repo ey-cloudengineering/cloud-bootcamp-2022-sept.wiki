@@ -31,10 +31,10 @@ This lab will be completed using the Azure Portal GUI.  Please make sure you can
 
 ![image](https://user-images.githubusercontent.com/68767923/190287380-825207f7-c243-48a8-a000-70a2bb08f25e.png)
 
-3. For Resource Group enter rg-c101-lab01-[region]-[2 letter initials][2 digits], e.g., rg-c101-lab01-mel-tt01.
+3. For Resource Group enter rg-c101-lab03-[region]-[2 letter initials][2 digits], e.g., rg-c101-lab03-mel-tt01.
 [[Resource Naming Convention]]
 
-4. For Region select your **assigned region from the lab handout**. (Asia Pacific) Australia Southeast or (Asia Pacific) Australia East
+4. For Region select (Asia Pacific) Australia East
 
 5. Click **Review + create** at the bottom of the screen.
 
