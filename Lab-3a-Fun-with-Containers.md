@@ -5,7 +5,7 @@
 
 
 # Required before getting started
-- [ ] Access the Azure Portal https://portal.azure.com/e12afd70-6ec4-47df-8300-a42b0a0870e8
+- [ ] Access the Azure Portal < See handout>
 - [ ] Lab Environment VM. The environment was created as part of day 1 Lab. https://github.com/ey-cloudengineering/cloud-bootcamp-2022-sept/wiki/Creating-Lab-Environment 
 
 # Lab Overview
@@ -35,7 +35,7 @@ Follow these steps to install Docker Desktop on your Lab Environment
 1. Open a PowerShell terminal (Terminal on Mac)
 2. Navigate to where you pulled down the terraform files from the previous exercise
 ```
-cd Users\tishan.thenuwara\Documents\source\ey_cloud_fundamentals
+cd Documents\source\cloud-bootcamp-2022-sept
 ```
 3. Update the repository by issuing a git pull to download the latest code
 ```
@@ -52,7 +52,7 @@ git pull
 ```
 4.  and open the lab_3a folder.
 ```
-cd Users\tishan.thenuwara\Documents\source\ey_cloud_fundamentals\lab_3\lab_3a\
+cd lab_3\lab_3a\
 ```
 
 
@@ -136,13 +136,13 @@ All clean!
 
 2. Now let's login to azure and the container register
 ```
-az login -t e12afd70-6ec4-47df-8300-a42b0a0870e8
+az login -t <tenent_id>
 ```
 ```
 az acr login -n acrcloud101lab03
 ```
 
-"acrcloud101lab03" is the name of the continer register we created for this lab
+"acrcloud101lab03" is the name of the container register we created for this lab
 
 
 Good. Let's continue...
