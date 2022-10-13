@@ -73,14 +73,14 @@ cd lab_3\lab_3a\
 cd source/ey_cloud_fundamentals/lab_3/lab_3a/
 ```
 
-![image](https://user-images.githubusercontent.com/29214831/194840663-e2eca1dc-e097-4ffb-afca-a3a85c3c3084.png)
+![image](https://user-images.githubusercontent.com/68767923/195484286-84cf0775-3719-4937-a8f3-ab4b14936a6e.png)
 
 4. Now let's use docker to build a new container image. In this directory a dockerfile has already been created which will take your index.html and pull it into the container image. Build the image with the following command
 
 ```
 docker build -t <your name>_web .
 ```
-![image](https://user-images.githubusercontent.com/29214831/194840709-14786903-4a1f-4299-bfa7-a8f0caac2894.png)
+![image](https://user-images.githubusercontent.com/68767923/195484196-adb5fb81-8325-4e90-8d63-bd70d48156ad.png)
 
 GREAT! you have just built a container with the web file you have modified. Now let's run it
 
@@ -101,7 +101,7 @@ _Translation for the command: docker run -d (detached) -p (expose port 80 from t
 docker ps
 ```
 
-![image](https://user-images.githubusercontent.com/29214831/194840777-90c8b684-77d7-4fd8-a274-191b2db9bad7.png)
+![image](https://user-images.githubusercontent.com/68767923/195484404-b820d3b8-b49d-40d4-bce6-ada29679f0ae.png)
 
 
 looks like the image is running.
@@ -122,17 +122,19 @@ Before we do that let's clean up and stop our current container.
 ```
 docker ps
 ```
-![image](https://user-images.githubusercontent.com/29214831/194840845-1ad59a0a-98ed-41c3-be01-b25b1d26b87f.png)
+![image](https://user-images.githubusercontent.com/68767923/195484481-2218deae-7420-4a8a-8312-935615ed0afc.png)
 
 let's kill this container by using the docker kill command and the container ID found on the left of the image name
 
 ```
 docker kill <container ID>
 ```
-![image](https://user-images.githubusercontent.com/29214831/194840875-e9794d59-6c04-4ec4-aa1c-3d41cb82777f.png)
+![image](https://user-images.githubusercontent.com/68767923/195484550-8d3771ee-b3f5-4c5e-93c3-2cdc6effec91.png)
 
 All clean!
-![image](https://user-images.githubusercontent.com/29214831/194840893-ffdfb094-0182-47fd-b819-65c9c053e85b.png)
+
+![image](https://user-images.githubusercontent.com/68767923/195484632-f9726b1f-d013-4bdb-a55b-3ee2b5f3108d.png)
+
 
 2. Now let's login to azure and the container register
 ```
@@ -153,7 +155,7 @@ Good. Let's continue...
 docker tag <image name> acrcloud101lab03.azurecr.io/<image name>
 ```
 
-![image](https://user-images.githubusercontent.com/29214831/194840933-87cf3ea6-8dd2-4dc7-b03f-c8bc1bb345ef.png)
+![image](https://user-images.githubusercontent.com/68767923/195485089-3fa318cc-6d21-4b0e-83c9-e998a2f6fc2f.png)
 
 
 4. Now let's push our container to the registry
@@ -162,11 +164,11 @@ docker tag <image name> acrcloud101lab03.azurecr.io/<image name>
 docker push acrcloud101lab03.azurecr.io/<image name>
 ```
 
-![image](https://user-images.githubusercontent.com/29214831/194840952-3cd47811-9632-4ef9-a029-0e9a482703b8.png)
+![image](https://user-images.githubusercontent.com/68767923/195485188-577df1f8-e115-48da-a9b0-74deca9f6e05.png)
 
 Great! now others can pull down your image and run it. To see all the images available in the register use the following command.
 
-![image](https://user-images.githubusercontent.com/29214831/194840978-9a981751-1a26-4cde-b7b3-2471ce34f239.png)
+![image](https://user-images.githubusercontent.com/68767923/195485268-f5731578-90c1-44bc-b4b3-f59a6a9c2d0f.png)
 
 ## running your mates container
 Let's try running one of your mates containers
@@ -181,6 +183,6 @@ Open a web browser and type in the address http://localhost
 
 and you should see your mates container!
 
-![image](https://user-images.githubusercontent.com/29214831/194841055-389cdb0c-0a30-439e-9224-e33896f4772f.png)
+![image](https://user-images.githubusercontent.com/68767923/195485361-d9f5cddf-7092-4f88-acc7-45dfa17c3f07.png)
 
 ***Lab3a Completed!*** 
