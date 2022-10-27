@@ -47,7 +47,7 @@ Git needs our email address and name to attach to git commits for records. We ne
 
 a. In the PowerShell window set your name
 ```
-git config --global username "Your Name"
+git config --global user.name "Your Name"
 ```
 b. Set your email address
 ```
