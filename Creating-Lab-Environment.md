@@ -36,7 +36,7 @@ The password must contain at least 3 of the following character classes:
 
 5. Select 'Change Size' to change the pre-selected VM size. Choose *D2s_v3* from the available list. *Note: This is the only permitted VM size for this environment*
 6. Select *Create* to begin the process. 
-7. Click on *My virtual machines* on the left to view the status of your new Virtual Machine. The status will be creating and this process can take up to 15 minutes to complete,see the below recommended reading material while you wait
+7. Click on *My virtual machines* on the left to view the status of your new Virtual Machine. The status will be creating and this process can take up to 15 minutes to complete, see the below recommended reading material while you wait
 * https://docs.microsoft.com/en-us/azure/bastion/bastion-overview
 * https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-overview
 * https://docs.microsoft.com/en-us/azure/developer/intro/azure-developer-create-resources
@@ -59,4 +59,4 @@ The lab VM has been created in a secure network and are not visible to the publi
 
 ![image](https://user-images.githubusercontent.com/68767923/190286713-8b19245f-2c08-4448-8fb4-4a86da2993e6.png)
 
-5. This will open a new tab in your browser which contain a secure Remote Desktop session to your Lab VM
+5. This will open a new tab in your browser which contain a secure Remote Desktop session to your Lab VM.
