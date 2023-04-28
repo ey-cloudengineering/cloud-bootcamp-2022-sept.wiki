@@ -1,4 +1,4 @@
-In this lab you will learn the basics of launching an Azure virtual machine (VM). The following instructions will show you how to launch your very first VM in Azure
+In this lab you will learn the basics of launching an Azure virtual machine (VM). The following instructions will show you how to launch your very first VM in Azure.
 
 [[_TOC_]]
 
@@ -21,7 +21,7 @@ In this lab you will be launching your first Azure VM using the Azure Portal.
 
 1. Login to the Azure Portal via *See Breakout Room Handout*
 
-***NOTE: If you receive an error 'You can't get there form here', ensure you try the full link above.*** 
+***NOTE: If you receive an error 'You can't get there from here', ensure you try the full link above.*** 
 
 ## Create Resource Group
 1. Click "**Resource Group**"
@@ -60,7 +60,7 @@ In this lab you will be launching your first Azure VM using the Azure Portal.
 
 ![image](https://user-images.githubusercontent.com/68767923/190288164-a8427e02-78da-44bb-aa14-8b182b9bfe5b.png)
 
-2. Click "**create**" under "Windows Server 2019 Datacenter"
+2. Click "**Create**" under "Windows Server 2019 Datacenter"
 
 ![image](https://user-images.githubusercontent.com/68767923/190288189-85494362-9141-4184-a502-39c62002db98.png)
 
@@ -81,6 +81,7 @@ In this lab you will be launching your first Azure VM using the Azure Portal.
 The form should now look something like this:
 
 ![image](https://user-images.githubusercontent.com/68767923/190287797-d2f5a4a1-ee0a-44b4-ac75-f1f7a0b75890.png)
+
 11. Click "**Next: Disks >**"
 
 ## Review Disk Allocation 
@@ -145,7 +146,7 @@ Once deployment has completed find the IP address for your new VM.
 
 ![image](https://user-images.githubusercontent.com/68767923/190288703-c3604f9f-f528-4f36-bac8-bf60e5673ac3.png)
 
-14. A the Windows login screen enter the same password you used for the VM earlier and press enter
+14. At the Windows login screen enter the same password you used for the VM earlier and press enter
 
 ![image](https://user-images.githubusercontent.com/68767923/190288767-f05be6ae-2212-49a2-827f-a2683eef3b8b.png)
 
@@ -153,6 +154,6 @@ Once deployment has completed find the IP address for your new VM.
 
 ![image](https://user-images.githubusercontent.com/68767923/190288902-eb048212-1680-4206-959a-08447d193594.png)
 
-Congratulations!!! you have manually Created your first VM and Connected to it.
+Congratulations!!! You have manually created your first VM and connected to it!
 
 Click [here](../wiki/Lab-1b-Launching-your-First-Azure-VM-using-Code) to go to Lab 1b
