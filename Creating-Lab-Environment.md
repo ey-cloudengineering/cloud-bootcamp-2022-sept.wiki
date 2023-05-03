@@ -11,7 +11,7 @@ Once successfully logged in using your normal Work login account, the following 
 ![image](https://user-images.githubusercontent.com/68767923/190286254-40859b28-b77c-4521-a85a-5ee5067a2931.png)
 
 1. Ensure the current directory is as per the Breakout Room handout.
-2. Search for *'dtl-c101-core-syd-01'* in the quick search box, then select the first available result
+2. Search for *'dtl-cloud101-core-syd-01'* in the quick search box, then select the first available result
 
 ![DevTestLab_Search](https://user-images.githubusercontent.com/29214831/189554948-f63de297-8857-464f-8551-f09cc7b5ef65.png)
 
@@ -60,3 +60,13 @@ The lab VM has been created in a secure network and are not visible to the publi
 ![image](https://user-images.githubusercontent.com/68767923/190286713-8b19245f-2c08-4448-8fb4-4a86da2993e6.png)
 
 5. This will open a new tab in your browser which contain a secure Remote Desktop session to your Lab VM.
+
+6. When you log in, open a powershell terminal and run _wsl --update_ command inside. 
+
+![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/127169479/235819741-90f30a81-d5cb-48b8-9a11-b0bb4018f14d.png)  
+  
+&nbsp;
+ 
+![MicrosoftTeams-image (3)](https://user-images.githubusercontent.com/127169479/235819736-7df20b0f-a576-4ccc-bcce-195f6952dc25.png)
+
+
