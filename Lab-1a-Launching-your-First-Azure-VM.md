@@ -65,7 +65,7 @@ In this lab you will be launching your first Azure VM using the Azure Portal.
 ![image](https://user-images.githubusercontent.com/68767923/190288189-85494362-9141-4184-a502-39c62002db98.png)
 
 3. Under "Subscription > Resource Group" click on the drop down list and select the Resource Group you created in the previous step ```(for example rg-c101-lab01-mel-tt01.)```
-4. Under "Virtual machine name" enter "**vm-c101-<your initials##>lab1a**" ```(for example vmtt01lab1a)```
+4. Under "Virtual machine name" enter "**vm-c101-<your initials##>lab1a**" ```(for example vm-tt01-lab1a)```
 5. For Region please select **assigned region from the lab handout** (Asia Pacific) Australia Southeast or (Asia Pacific) Australia East
 6. Leave the default settings for
 - Availability options
@@ -92,18 +92,18 @@ The form should now look something like this:
 2. Under "Subnet" select the default subnet assigned by Azure.
 3. Under "Public IP" use the provided public IP address.
 4. Ensure that inbound ports is set to "RDP(3389)"
-5. Leave everything else default
-6. Click "Review + create"
-The form should now look something like this:
+5. Ensure that "Delete public IP and NIC when VM is deleted" is selected
+6. Leave everything else default
+7. The form should now look something like this:
 
 ![image](https://user-images.githubusercontent.com/68767923/190287860-cd824031-2577-4cbf-a50f-2865d0133b35.png)
 
-7. Then click "**Review + Create**"
-8. On the next screen click on "**Create**"
+8. Then click "**Review + Create**"
+9. On the next screen click on "**Create**"
 
 ![image](https://user-images.githubusercontent.com/68767923/190287989-b77066a1-7b45-48ee-8d61-82bebb23bcbb.png)
 
-9. It will take some time to create the Virtual Machine.  You will be able to see progress on the next screen
+10. It will take some time to create the Virtual Machine.  You will be able to see progress on the next screen
 
 ![image](https://user-images.githubusercontent.com/68767923/190288040-9afbf205-1abf-418d-9d55-f64c2621dfc6.png)
 
@@ -123,7 +123,7 @@ Once deployment has completed find the IP address for your new VM.
 
 8. Open **Remote Desktop** app in Windows **on your local Laptop**. Click on the Start Menu and start typing Remote Desktop Connect.
 
-![image](https://user-images.githubusercontent.com/68767923/190154561-ded95dee-bf81-43c0-9221-c36b9422c4ad.png)
+![Remote Desktop Search](https://user-images.githubusercontent.com/127169479/235823636-ca7f9fb3-f679-4c63-b9c8-964f1183e9a2.png)
 
 9. In the app click on Add then PCs
 
