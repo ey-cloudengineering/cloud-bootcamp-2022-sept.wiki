@@ -67,6 +67,7 @@ The lab VM has been created in a secure network and are not visible to the publi
   
 &nbsp;
  
-![MicrosoftTeams-image (3)](https://user-images.githubusercontent.com/127169479/235819736-7df20b0f-a576-4ccc-bcce-195f6952dc25.png)
+![Screenshot 2023-05-03 at 11 39 03 am](https://user-images.githubusercontent.com/127169479/235827952-b0d059b3-bd6f-4425-8165-c504ae93c697.png)
+
 
 
